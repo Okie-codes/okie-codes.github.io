@@ -1,17 +1,15 @@
 # Setup
-title:               Lanyon
-tagline:             'A Jekyll theme'
-description:         'A reserved <a href="https://jekyllrb.com" target="_blank">Jekyll</a> theme that places the utmost gravity on content with a hidden drawer. Made by <a href="https://twitter.com/mdo" target="_blank">@mdo</a>.'
-url:                 http://lanyon.getpoole.com
+title:               Malavika M Nair
+tagline:             'Personal Website'
+description:         'I am a final year undergraduate majoring in Physics at the Indian Institute of Science Education and Research, Tirupati, India. This is where I put up uploadable snippets of me. Links to these snippets are on the right.'
 baseurl:             ''
 paginate:            5
 permalink:           pretty
 
 # About/contact
 author:
-  name:              Mark Otto
-  url:               https://twitter.com/mdo
-  email:             markdotto@gmail.com
+  name:              Malavika M Nair
+  email:             maluvikamnair@gmail.com
 
 # Gems
 plugins:
