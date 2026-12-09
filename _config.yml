@@ -2,6 +2,7 @@
 title:               Malavika M Nair
 tagline:             'Personal Website'
 description:         'I am a final year undergraduate majoring in Physics at the Indian Institute of Science Education and Research, Tirupati, India. This is where I put up uploadable snippets of me. Links to these snippets are on the right.'
+url:                  https://github.io
 baseurl:             ''
 paginate:            5
 permalink:           pretty
