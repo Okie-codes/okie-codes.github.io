@@ -9,6 +9,6 @@ title: About
 </p>
 
 
-(<img width="300" height="313" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />)
+<img width="200" height="213" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />
 
 
