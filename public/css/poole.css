@@ -428,3 +428,17 @@ a.pagination-item:hover {
     border-bottom-right-radius: 4px;
   }
 }
+
+.image-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.image-row img {
+  flex: 1;
+  min-width: 0; /* Prevents flex items from overflowing Lanyon's narrow container */
+  margin: 0;    /* Overrides Poole's default bottom margin on images */
+  object-fit: cover;
+}
+
