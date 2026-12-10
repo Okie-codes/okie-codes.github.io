@@ -35,3 +35,49 @@ title: Home
     <span class="pagination-item newer">Newer</span>
   {% endif %}
 </div>
+
+<div class="octopus-track">
+  <div class="octopus">🐙</div>
+</div>
+
+<style>
+  .octopus-track {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    height: 50px;
+    margin: 1rem 0;
+  }
+
+  .octopus {
+    font-size: 2rem;
+    position: absolute;
+    left: 0;
+    animation: scurry 8s linear infinite;
+  }
+
+  /* Moves across the container and flips direction at each end */
+  @keyframes scurry {
+    0% {
+      left: 0%;
+      transform: scaleX(-1); /* Faces right */
+    }
+    49% {
+      left: calc(100% - 2.5rem);
+      transform: scaleX(-1);
+    }
+    50% {
+      left: calc(100% - 2.5rem);
+      transform: scaleX(1);  /* Faces left */
+    }
+    99% {
+      left: 0%;
+      transform: scaleX(1);
+    }
+    100% {
+      left: 0%;
+      transform: scaleX(-1);
+    }
+  }
+</style>
+
