@@ -8,7 +8,7 @@ title: About
   Thanks for reading!
 </p>
 
- <img width="200" height="173" align="center" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />!
+ <img width="200" height="173" align="center" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />
 
 
 
