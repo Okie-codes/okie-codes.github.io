@@ -8,7 +8,7 @@ title: About
   Thanks for reading!
 </p>
 
-This is me ![Icon]<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/07bc41b8-5803-4635-bf8c-94dfe775ee13" /> <img width="200" height="173" align="center" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />!
+ <img width="200" height="173" align="center" alt="image" src="https://github.com/user-attachments/assets/6de416eb-6aa4-412a-900e-7dc91350de10" />!
 
 
 
