@@ -1,0 +1,7 @@
+---------------------------
+layout: layout
+title: Ising Model
+---------------------------
+
+This was my first attempt at making the Ising model, in a 30x30 lattice running for 100000 iterations. Mostly successful. For two cases of T = 4.0, greater than the critical Onsanger temperature of $\approx 2.269$, and T = 2.0, well under the threshold of criticality.
+
